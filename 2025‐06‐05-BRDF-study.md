@@ -1,3 +1,5 @@
+# Good intro materials that I've studied today
+
 Intro to Steradian/ solid angles (very good)
 
 https://www.youtube.com/watch?v=44JCup_ryHo
